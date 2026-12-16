@@ -588,11 +588,12 @@ function createScene(e) {
   duplicate('deployment-stats',['setup-stat','setup-caption'],[{dx:260,dy:0,edits:['35%','faster deployment']}]);
   text('approval-note',116,3745,'Supported express approvals reaching 17.4% by Q2',lt(11),{w:470});
   text('eeg-title',676,3340,'eeg/hack at Bilt\nGrand Prize',he(24,600,1.2),{w:480});
-  text('eeg-host',676,3420,'NYU EEG · PERI · BILT',lt(12,palette.accent,500),{w:470});
+  text('eeg-host',676,3420,'LARGEST STUDENT-RUN HACKATHON AT NYU · EEG',lt(12,palette.accent,500),{w:470});
   text('eeg-date',676,3455,'DECEMBER 2026 · OPEN SEATS',lt(11));
   text('eeg-body',676,3490,'Built Open Seats, a marketplace for unsold seats at local classes and events, with an AI concierge that holds a seat and sends you a Bilt Checkout link.',body,{w:460});
-  text('eeg-stat',676,3650,'1st',he(40,600,1,palette.ink));
-  text('eeg-caption',676,3705,'overall\n(grand prize)',lt(11),{w:110});
+  text('eeg-sponsors',676,3585,'SPONSORS: WHOP · PERI · BILT · MASSIVE · STRING · NETLIFY · VERT · VERCEL · FACTORY',lt(11),{w:460});
+  text('eeg-stat',676,3680,'1st',he(40,600,1,palette.ink));
+  text('eeg-caption',676,3735,'overall\n(grand prize)',lt(11),{w:110});
   duplicate('eeg-stats',['eeg-stat','eeg-caption'],[{dx:125,dy:0,edits:['1st','Vert\n(UI/UX)']},{dx:250,dy:0,edits:['4th','String\n(browser use)']},{dx:375,dy:0,edits:['4x','track\nfinalist']}]);
   path('awards-row',[{x:640,y:3800},{x:1200,y:3800}],{stroke:palette.line});
   text('award-title',676,3830,'Trade the Knight\n1st Place',he(24,600,1.2),{w:480});
