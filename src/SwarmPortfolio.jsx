@@ -516,10 +516,10 @@ function createScene(e) {
   rect('seat-pick',146+6*44,1116,32,24,{r:5,fill:'#d9a441',stroke:'#b9852a',deps:['d:seat-rows:0']});
   text('seats-prize',146,1242,'Grand Prize',he(30,600,1.1,'#7a5312'),{deps:['r:seats']});
   text('openseats-title',676,1010,'Open Seats',textStyles.h3,{w:480});
-  text('openseats-award',676,1060,'GRAND PRIZE · EEG/HACK AT BILT',lt(12,palette.accent,500),{w:470});
+  text('openseats-award',676,1060,'GRAND PRIZE + 1ST PLACE VERT (UI/UX) · EEG/HACK AT BILT',lt(12,palette.accent,500),{w:470});
   text('openseats-date',676,1095,'DECEMBER 2026',lt(11));
   text('openseats-desc',676,1133,'A marketplace for unsold seats at local classes and events, priced in Bilt points. You tell the AI concierge what you want, and it holds a matching seat and sends you a one-tap Bilt Checkout link.',body,{w:455});
-  text('openseats-tech',676,1255,'Effect · TypeScript · React · Claude · Bilt Checkout · String',lt(11));
+  text('openseats-tech',676,1255,'Effect · TypeScript · React · Anthropic API · Bilt Checkout · String',lt(11));
   text('openseats-demo',676,1300,'Live demo ↗',lt(13,palette.accent,500));link('openseats-demo','https://open-seats-nyu.netlify.app/');
   text('openseats-link',800,1300,'Explore repository ↗',lt(13,palette.accent,500));link('openseats-link','https://github.com/iddobarnoon/open-seats');
 
@@ -561,8 +561,8 @@ function createScene(e) {
   const code=['// a few things about me','const iddo = {','  basedIn: "New York, NY",','  studies: "CS + Mathematics",','  school: "NYU Courant",','  drawnTo: [','    "all things data",','    "AI agents",','    "inference / ML infra",','    "FDE work"','  ]','};'];
   code.forEach((line,index)=>text('code-'+index,704,2364+index*25,line,textStyles.code,{deps:['r:terminal']}));
 
-  frame('experience',2740,3780,true);
-  vertical('experience-divider',640,2740,3780);
+  frame('experience',2740,4260,true);
+  vertical('experience-divider',640,2740,4260);
   text('experience-kicker',116,2790,'04 / EXPERIENCE',small);
   text('experience-title',116,2830,'Professional\nExperience',heading,{w:480,grow:true});
   text('fellowships-kicker',676,2790,'05 / FELLOWSHIPS + AWARDS',small);
@@ -587,27 +587,35 @@ function createScene(e) {
   text('setup-caption',116,3705,'less setup time',small);
   duplicate('deployment-stats',['setup-stat','setup-caption'],[{dx:260,dy:0,edits:['35%','faster deployment']}]);
   text('approval-note',116,3745,'Supported express approvals reaching 17.4% by Q2',lt(11),{w:470});
-  text('award-title',676,3340,'Trade the Knight\n1st Place',he(24,600,1.2),{w:480});
-  text('award-host',676,3420,'RUTGERS UNIVERSITY · CITADEL',lt(12,palette.accent,500),{w:470});
-  text('award-date',676,3455,'MARCH 2026 · ALGORITHMIC TRADING',lt(11));
-  text('award-body',676,3490,'Built four bots for pairs trading, market-making, statistical arbitrage, and prediction markets, plus a real-time market data dashboard.',body,{w:460});
-  text('return-stat',676,3650,'102%',he(40,600,1,palette.ink));
-  text('return-caption',676,3705,'return / 8-hour session',lt(11));
-  text('sharpe-stat',960,3650,'2.26',he(40,600,1,palette.ink));
-  text('sharpe-caption',960,3705,'Sharpe ratio',lt(11));
-  frame('contact',3780,4210);
-  guide('contact-guide','x',116,3800);
-  text('contact-kicker',116,3840,'06 / NEXT UP',small,{snap:'contact-guide'});
-  text('contact-title',116,3890,'Let’s build\nsomething good.',{...textStyles.h1,color:palette.accent},{w:950,snap:'contact-guide',grow:true});
-  text('contact-email',116,4070,'iddobarnoon@gmail.com ↗',textStyles.lead);link('contact-email','mailto:iddobarnoon@gmail.com');
-  text('contact-copy',790,4070,'Feel free to email!',body,{w:370});
-  text('contact-linkedin',116,4140,'LinkedIn ↗',lt(13,palette.accent,500));link('contact-linkedin','https://linkedin.com/in/iddobarnoon');
-  frame('footer',4210,4320,true);
-  text('copyright',116,4250,'© '+new Date().getFullYear()+' Iddo Barnoon',small);
-  text('footer-linkedin',760,4250,'LinkedIn ↗',small);link('footer-linkedin','https://linkedin.com/in/iddobarnoon');
-  text('footer-link',1000,4250,'GitHub ↗',small);link('footer-link','https://github.com/iddobarnoon');
+  text('eeg-title',676,3340,'eeg/hack at Bilt\nGrand Prize',he(24,600,1.2),{w:480});
+  text('eeg-host',676,3420,'NYU EEG · PERI · BILT',lt(12,palette.accent,500),{w:470});
+  text('eeg-date',676,3455,'DECEMBER 2026 · OPEN SEATS',lt(11));
+  text('eeg-body',676,3490,'Built Open Seats, a marketplace for unsold seats at local classes and events, with an AI concierge that holds a seat and sends you a Bilt Checkout link.',body,{w:460});
+  text('eeg-stat',676,3650,'1st',he(40,600,1,palette.ink));
+  text('eeg-caption',676,3705,'overall\n(grand prize)',lt(11),{w:110});
+  duplicate('eeg-stats',['eeg-stat','eeg-caption'],[{dx:125,dy:0,edits:['1st','Vert\n(UI/UX)']},{dx:250,dy:0,edits:['4th','String\n(browser use)']},{dx:375,dy:0,edits:['4x','track\nfinalist']}]);
+  path('awards-row',[{x:640,y:3800},{x:1200,y:3800}],{stroke:palette.line});
+  text('award-title',676,3830,'Trade the Knight\n1st Place',he(24,600,1.2),{w:480});
+  text('award-host',676,3910,'RUTGERS UNIVERSITY · CITADEL',lt(12,palette.accent,500),{w:470});
+  text('award-date',676,3945,'MARCH 2026 · ALGORITHMIC TRADING',lt(11));
+  text('award-body',676,3980,'Built four bots for pairs trading, market-making, statistical arbitrage, and prediction markets, plus a real-time market data dashboard.',body,{w:460});
+  text('return-stat',676,4140,'102%',he(40,600,1,palette.ink));
+  text('return-caption',676,4195,'return / 8-hour session',lt(11));
+  text('sharpe-stat',960,4140,'2.26',he(40,600,1,palette.ink));
+  text('sharpe-caption',960,4195,'Sharpe ratio',lt(11));
+  frame('contact',4260,4690);
+  guide('contact-guide','x',116,4280);
+  text('contact-kicker',116,4320,'06 / NEXT UP',small,{snap:'contact-guide'});
+  text('contact-title',116,4370,'Let’s build\nsomething good.',{...textStyles.h1,color:palette.accent},{w:950,snap:'contact-guide',grow:true});
+  text('contact-email',116,4550,'iddobarnoon@gmail.com ↗',textStyles.lead);link('contact-email','mailto:iddobarnoon@gmail.com');
+  text('contact-copy',790,4550,'Feel free to email!',body,{w:370});
+  text('contact-linkedin',116,4620,'LinkedIn ↗',lt(13,palette.accent,500));link('contact-linkedin','https://linkedin.com/in/iddobarnoon');
+  frame('footer',4690,4800,true);
+  text('copyright',116,4730,'© '+new Date().getFullYear()+' Iddo Barnoon',small);
+  text('footer-linkedin',760,4730,'LinkedIn ↗',small);link('footer-linkedin','https://linkedin.com/in/iddobarnoon');
+  text('footer-link',1000,4730,'GitHub ↗',small);link('footer-link','https://github.com/iddobarnoon');
   for(const el of t) if(links.has(el.id)) el.href=links.get(el.id);
-  return {els:t,tasks:n,groups:r,height:4320};
+  return {els:t,tasks:n,groups:r,height:4800};
 
 }
 
