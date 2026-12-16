@@ -42,6 +42,8 @@ test('resume projects and employers retain their exact destinations', () => {
     'project-link':'https://github.com/iddobarnoon/BudgetWise',
     'project-link~1':'https://github.com/iddobarnoon/PersistentDocuStore',
     'trading-link':'https://github.com/iddobarnoon/HFPredictionMarketBot',
+    'openseats-demo':'https://open-seats-nyu.netlify.app/',
+    'openseats-link':'https://github.com/iddobarnoon/open-seats',
     'axonius-company':'https://www.axonius.com/',
     'lendbuzz-company':'https://www.lendbuzz.com/',
     'contact-linkedin':'https://linkedin.com/in/iddobarnoon'
