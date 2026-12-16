@@ -520,7 +520,7 @@ function createScene(e) {
   text('openseats-date',676,1095,'DECEMBER 2026',lt(11));
   text('openseats-desc',676,1133,'A marketplace for unsold seats at local classes and events, priced in Bilt points. You tell the AI concierge what you want, and it holds a matching seat and sends you a one-tap Bilt Checkout link.',body,{w:455});
   text('openseats-tech',676,1255,'Effect · TypeScript · React · Anthropic API · Bilt Checkout · String',lt(11));
-  text('openseats-demo',676,1300,'Live demo ↗',lt(13,palette.accent,500));link('openseats-demo','https://open-seats-nyu.netlify.app/');
+  text('openseats-demo',676,1300,'Live demo ↗',lt(13,palette.accent,500));link('openseats-demo','https://open-seats-nyu.netlify.app/onboarding');
   text('openseats-link',800,1300,'Explore repository ↗',lt(13,palette.accent,500));link('openseats-link','https://github.com/iddobarnoon/open-seats');
 
   frame('project-grid',1360,1840,true);
